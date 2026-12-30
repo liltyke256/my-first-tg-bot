@@ -1,17 +1,8 @@
-# Your bot token lives here. Never commit this file.
+# secrets
 .env
 
-# Python
-__pycache__/
-*.py[cod]
-.venv/
-venv/
+# compiled binary
+/story-bot
 
-# Tooling caches
-.mypy_cache/
-.ruff_cache/
-.pytest_cache/
-
-# Local runtime logs (httpx output can contain the token)
-bot.log
-*.log
+# local data (future book storage)
+/data/
